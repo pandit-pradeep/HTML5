@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:  #4000ff;
+}
+
+.form {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(63, 81, 81);
+    color: white;
+    height: 350px;
+    width: 400px;
+    border-radius: 5px;
+    
+}
+h1{
+    color: chocolate;
+    margin-bottom: 20px;
+}
+
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+.btn{
+    background-color: brown;
+    color: wheat;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-top: 10px;
+}
